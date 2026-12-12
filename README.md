@@ -25,8 +25,9 @@ PowerShell 7 from the repository root.
 ~~~
 
 In **Actions → Build or publish Factorio mod**, choose `build` for a
-downloadable ZIP, `publish-new` for the first Mod Portal listing, or
+downloadable ZIP, `publish-new` for the first Mod Portal listing and its Mining tag, or
 `upload-release` for an update. The upload operations use the
-`FACTORIO_API_KEY` repository secret. Create the key with the corresponding
-**ModPortal: Publish Mods** or **ModPortal: Upload Mods** permission.
+`FACTORIO_API_KEY` repository secret. Enable **ModPortal: Publish Mods**
+and **ModPortal: Edit Mods** for the first listing. Later releases use
+**ModPortal: Upload Mods**.
 [Factorio profile](https://factorio.com/profile)
