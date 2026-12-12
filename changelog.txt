@@ -1,4 +1,13 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.9
+Date: 2026-12-12
+  Changes:
+    - Ported to Factorio 2.1 and Space Exploration 0.7.
+  Bugfixes:
+    - Honor the startup toggle when processing newly generated chunks.
+    - Keep the original resource if its replacement cannot be created.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.0.8
 Date: 2022-07-22
   Changes:
