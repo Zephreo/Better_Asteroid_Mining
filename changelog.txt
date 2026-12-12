@@ -1,0 +1,46 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.8
+Date: 2022-07-22
+  Changes:
+    - Added a method to uninstall the mod: Untick startup option, load game, save game, then mod may be removed without destroying ores.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.7
+Date: 2021-01-12
+  Changes:
+    - Tweaked resource amounts to reduce overall yield.  Base yield is lower and minimum yield is lower.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.6
+Date: 2020-12-25
+  Bugfixes:
+    - Disregard removed "bam-...-placeholder" ores.  The original ore was never removed and these ores didn't do anything
+    - Fixed unintended interaction with prospector.  May affect other mods that use derivative ores.
+    - Another fix for mods with localized names.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.5
+Date: 2020-12-02
+  Bugfixes:
+    - Fixed localization
+---------------------------------------------------------------------------------------------------
+Version: 1.0.4
+Date: 2020-10-21
+  Bugfixes:
+    - Fixed logic error on applying retroactively to a game.  Copy pasting code is bad.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.3
+Date: 2020-10-20
+  Changes:
+    - Mod now modifies space resources if added to an in-progress game
+  Bugfixes:
+    - Fixed script error when viewing a non-SE surface
+---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2020-10-19
+  Changes:
+    - Rebalanced infinite ore threshholds to better reflect actual ore generation amounts.
+  Bugfixes:
+    - Fixed the remote call to properly check if a zone is space or not.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2020-10-19
+  Features:
+    - Initial Release
