@@ -1,0 +1,19 @@
+{
+  "category": "content",
+  "license": "default_mit",
+  "description": "Makes ore patches in Space Exploration space zones inexhaustible. Factorio 2.1 fork of [Better Asteroid Mining](https://mods.factorio.com/mod/Better_Asteroid_Mining) by Mylon.",
+  "tags": [
+    "mining"
+  ],
+  "files": [
+    "info.json",
+    "control.lua",
+    "data-updates.lua",
+    "settings.lua",
+    "changelog.txt",
+    "thumbnail.png",
+    "README.md",
+    "LICENSE",
+    "locale"
+  ]
+}

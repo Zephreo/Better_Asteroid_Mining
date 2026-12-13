@@ -17,17 +17,23 @@ finite ore patches.
 
 ## Releases
 
-The release ID is `zephreo_better_asteroid_mining`. Build a ZIP with
-PowerShell 7 from the repository root.
+`info.json` defines the Mod Portal ID, title, version, and homepage. `release.json`
+defines what goes into the ZIP and the listing's category, license, description, and
+tags. The workflow and ZIP builder read these files from this repository.
+
+Build a ZIP from the repository root with PowerShell 7.
 
 ~~~powershell
 ./scripts/Build-Mod.ps1
 ~~~
 
-In **Actions → Build or publish Factorio mod**, choose `build` for a
-downloadable ZIP, `publish-new` for the first Mod Portal listing and its Mining tag, or
-`upload-release` for an update. The upload operations use the
-`FACTORIO_API_KEY` repository secret. Enable **ModPortal: Publish Mods**
-and **ModPortal: Edit Mods** for the first listing. Later releases use
-**ModPortal: Upload Mods**.
-[Factorio profile](https://factorio.com/profile)
+On GitHub, open **Actions → Build or publish Factorio mod → Run workflow**.
+
+- **build** creates a downloadable ZIP under **Artifacts**.
+- **publish-new** creates the Mod Portal listing and sets its metadata.
+- **upload-release** uploads a new version. Bump the version in `info.json`
+  and update `changelog.txt` first.
+
+Set the `FACTORIO_API_KEY` repository secret to a key from your Factorio profile.
+Initial publication uses **ModPortal: Publish Mods** and **ModPortal: Edit Mods**.
+Later releases use **ModPortal: Upload Mods**. [Factorio profile](https://factorio.com/profile)
